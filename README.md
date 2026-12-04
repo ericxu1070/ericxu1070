@@ -1,6 +1,6 @@
 ### Hi, I'm Eric
 
-I'm doing a one-year M.S. in Scientific Computing and Applied Mathematics at UC Santa Cruz, where I also got my B.S. in applied math. I work in Ashesh Chattopadhyay's TACS Lab on forecasting extreme weather a few weeks ahead, and part-time at Vayuh.ai on the same problem. I'm applying to PhD programs for Fall 2027.
+I'm currently a M.S. in Scientific Computing and Applied Mathematics at UC Santa Cruz. I work in TACS Lab on forecasting extreme weather at subseasonal leads, and part-time at Vayuh.ai on the same problem. I'm applying to PhD programs for Fall 2027.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![JAX](https://img.shields.io/badge/JAX-5E97F6?logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![Triton](https://img.shields.io/badge/Triton-GPU%20kernels-76B900) ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white) ![HPC](https://img.shields.io/badge/HPC-SLURM%20%7C%20PBS%20%7C%20Derecho-555555)
 
