@@ -1,4 +1,8 @@
-"""Render assets/lorenz-{light,dark}.gif: five Lorenz-63 trajectories from nearly identical starts."""
+"""Render assets/lorenz-{light,dark}.gif: five Lorenz-63 trajectories from nearly identical starts.
+
+Usage (run from the repo root, the GIFs are written to ./assets/):
+    uv run --with numpy --with matplotlib --with scipy --with pillow python scripts/lorenz_gif.py
+"""
 import numpy as np
 import matplotlib
 matplotlib.use("Agg")
